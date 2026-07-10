@@ -1,16 +1,21 @@
 [versions]
-agp = "9.1.1"
+agp = "9.2.1"
+kotlin = "2.2.10"
+hilt = "2.59.2"
+ksp = "2.2.10-2.0.2"
+
+
 coreKtx = "1.17.0"
 junit = "4.13.2"
 junitVersion = "1.3.0"
 espressoCore = "3.7.0"
 lifecycleRuntimeKtx = "2.10.0"
 activityCompose = "1.12.4"
-kotlin = "2.2.10"
+
 composeBom = "2024.09.00"
 navigation = "2.9.3"
 
-hilt = "2.57.1"
+
 hiltNavigation = "1.3.0"
 
 room = "2.7.2"
@@ -97,7 +102,6 @@ camera-view = { group = "androidx.camera", name = "camera-view", version.ref = "
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 
-ksp = { id = "com.google.devtools.ksp", version = "2.2.10-2.0.2" }
-
-hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+dagger-hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+google-ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 
