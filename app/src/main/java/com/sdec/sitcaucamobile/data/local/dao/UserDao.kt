@@ -21,4 +21,10 @@ interface UserDao {
     @Query("DELETE FROM users")
     suspend fun deleteAll()
 
+    @Query("SELECT * FROM users WHERE usuario = :usuario AND password = :password LIMIT 1")
+    suspend fun login(
+        usuario: String,
+        password: String
+    ): UserEntity?
+
 }
